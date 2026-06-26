@@ -1,0 +1,24 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: course-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/edulearn_course?createDatabaseIfNotExist=true
+    username: root
+    password: "#Rahul@7505"
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+jwt:
+  secret: ${JWT_SECRET}
