@@ -23,6 +23,11 @@ spring:
           predicates:
             - Path=/api/lessons/**
 
+        - id: resource-service
+          uri: lb://lesson-service
+          predicates:
+            - Path=/api/resources/**
+
         - id: enrollment-service
           uri: lb://enrollment-service
           predicates:
